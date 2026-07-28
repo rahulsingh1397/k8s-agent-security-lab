@@ -1,4 +1,20 @@
+# External assets — never in git
 bin/
 keys/
 docker-data/
 Docker Desktop Installer.exe
+
+# Secrets and credentials
+*.key
+*.pem
+*.crt
+kubeconfig*
+.env
+.env.*
+*.sa
+*.token
+
+# Evidence artifacts (large / sensitive)
+evidence/*.pcap
+evidence/*.raw
+evidence/*.tar.gz
