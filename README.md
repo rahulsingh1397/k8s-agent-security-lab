@@ -46,7 +46,7 @@ flowchart TB
 | # | Control | Threat it breaks | Status |
 |---|---------|------------------|--------|
 | 01 | NetworkPolicy egress | data exfiltration | done |
-| 02 | Secrets scoping | credential theft | planned |
+| 02 | Secrets scoping | credential theft | done |
 | 03 | Pod Security Standards | container escape via root | planned |
 | 04 | RuntimeClass isolation | kernel-level escape | planned |
 | 05 | Admission control (OPA) | non-compliant workloads | planned |
@@ -61,4 +61,4 @@ and the manifests applied.
 (curl → 200). A default-deny NetworkPolicy closed it (→ 000, including raw-IP and
 DNS). A scoped allowlist restored DNS while keeping web egress blocked — least
 privilege, one destination at a time. DNS itself is an exfil channel, so egress
-control must cover all outbound, not just web.# k8s-agent-security-lab
+control must cover all outbound, not just web.
