@@ -48,7 +48,7 @@ flowchart TB
 | 01 | NetworkPolicy egress | data exfiltration | done |
 | 02 | Secrets scoping | credential theft | done |
 | 03 | Pod Security Standards | container escape via root | done |
-| 04 | RuntimeClass isolation | kernel-level escape | planned |
+| 04 | RuntimeClass isolation | kernel-level escape | done |
 | 05 | Admission control (OPA) | non-compliant workloads | planned |
 | 06 | Supply chain (cosign) | poisoned images | planned |
 
