@@ -1,13 +1,11 @@
 apiVersion: constraints.gatekeeper.sh/v1beta1
 kind: K8sRequiredLabels
 metadata:
-  name: pod-must-have-owner
+  name: pods-must-have-team
 spec:
   match:
     kinds:
       - apiGroups: [""]
         kinds: ["Pod"]
-    namespaces: ["admission-demo"]
   parameters:
-    labels:
-      - owner
+    labels: ["team"]

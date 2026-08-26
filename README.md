@@ -49,7 +49,7 @@ flowchart TB
 | 02 | Secrets scoping | credential theft | done |
 | 03 | Pod Security Standards | container escape via root | done |
 | 04 | RuntimeClass isolation | kernel-level escape | done |
-| 05 | Admission control (OPA) | non-compliant workloads | done |
+| 05 | Admission control (Gatekeeper) | non-compliant workloads | done |
 | 06 | Supply chain (cosign) | poisoned images | planned |
 
 Each exercise folder has a `NOTES.md` (what I did, what I found, the security claim)
